@@ -3,9 +3,10 @@ message: "If you cite or reference this scientific hypothesis and clinical study
 type: article
 title: "Intraoperative Kshara-Guided Differential Margin Mapping Followed by Targeted Agni Karma and Open Vrana Ropana for Localized Cutaneous Tumors: A Scientific Hypothesis and Biopsy-Correlated Clinical Study Protocol"
 version: "1.0.0"
+doi: "10.5281/zenodo.25002796"
 date-released: "2026-12-09"
 license: "CC-BY-4.0"
-url: "https://github.com/shivakumar777-web/kshara-agni-cutaneous-tumor-protocol"
+url: "https://doi.org/10.5281/zenodo.25002796"
 repository-code: "https://github.com/shivakumar777-web/kshara-agni-cutaneous-tumor-protocol"
 authors:
   - family-names: "Samudri"
